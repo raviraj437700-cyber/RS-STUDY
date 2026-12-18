@@ -1,0 +1,1 @@
+import "./globals.css"; import type { Metadata } from "next"; export const metadata: Metadata = { title: "RS STUDY | Bihar Board", description: "Bihar Board notes and chapter-wise study PDFs." }; export default function RootLayout({children}:{children:React.ReactNode}) { return <html lang="hi"><body>{children}</body></html>; }
