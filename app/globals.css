@@ -43,3 +43,37 @@
 @keyframes orbit{to{transform:rotate(360deg)}}
 @media(max-width:640px){.class-card{min-height:170px;padding:16px}.class-number{margin-top:15px;font-size:45px}.class-bottom{padding-top:12px}.study-panel{border-radius:22px}.ambient{filter:blur(55px)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+/* Admin dashboard visual refresh — styling only */
+.admin-shell{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 12% 8%,#31205f 0%,transparent 34%),radial-gradient(ellipse at 88% 22%,#063b55 0%,transparent 30%),radial-gradient(ellipse at 60% 100%,#4a1749 0%,transparent 35%),#080a16}
+.admin-shell:before,.admin-shell:after{content:"";position:fixed;z-index:-1;pointer-events:none;border-radius:999px;filter:blur(75px);opacity:.38;animation:adminFloat 13s ease-in-out infinite alternate}
+.admin-shell:before{width:300px;height:300px;left:-110px;top:18%;background:#8b5cf6}
+.admin-shell:after{width:340px;height:340px;right:-130px;bottom:8%;background:#06b6d4;animation-delay:-6s}
+.admin-shell>header{position:relative;z-index:2;background:linear-gradient(90deg,rgba(17,16,42,.88),rgba(9,20,39,.78),rgba(35,13,48,.82));backdrop-filter:blur(18px);box-shadow:0 8px 35px #0003}
+.admin-shell .glass{position:relative;overflow:hidden;border:1px solid rgba(196,181,253,.2);background:linear-gradient(145deg,rgba(43,34,91,.7),rgba(13,22,43,.82) 55%,rgba(48,20,65,.68));box-shadow:0 18px 55px #0005,inset 0 1px 0 #ffffff20;backdrop-filter:blur(22px);animation:adminCardIn .55s ease both;transition:border-color .25s,box-shadow .25s,transform .25s}
+.admin-shell .glass:hover{border-color:#a78bfa66;box-shadow:0 22px 65px #0006,0 0 25px #8b5cf622,inset 0 1px 0 #ffffff25}
+.admin-shell .glass h2{color:#f5f3ff}
+.admin-shell input:not([type=file]),.admin-shell select{border:1px solid #a78bfa35!important;background:rgba(8,12,31,.78)!important;color:#f5f3ff!important;outline:none;transition:border-color .2s,box-shadow .2s,transform .2s}
+.admin-shell input:not([type=file]):focus,.admin-shell select:focus{border-color:#a78bfa!important;box-shadow:0 0 0 3px #8b5cf626,0 0 22px #8b5cf622}
+.admin-shell input::placeholder{color:#94a3b8}
+.admin-shell select option{background:#111326;color:#f5f3ff}
+.admin-shell button{transition:transform .2s,filter .2s,box-shadow .2s}
+.admin-shell button:hover:not(:disabled){filter:brightness(1.13);transform:translateY(-2px)}
+.admin-shell button:disabled{opacity:.55;cursor:not-allowed}
+.admin-shell button.bg-violet-600{border:1px solid #c4b5fd55;background:linear-gradient(110deg,#7c3aed,#6d28d9 52%,#0891b2);box-shadow:0 8px 25px #7c3aed44}
+.admin-shell .glass .text-3xl.font-black{background:linear-gradient(100deg,#fff,#c4b5fd 48%,#67e8f9);-webkit-background-clip:text;background-clip:text;color:transparent}
+.admin-shell details{border-color:#a78bfa2b!important;background:linear-gradient(110deg,#ffffff0b,#8b5cf60b)!important;transition:border-color .2s,background .2s}
+.admin-shell details[open]{border-color:#a78bfa88!important;background:#8b5cf610!important}
+.admin-shell summary{list-style:none;position:relative;padding-right:22px}
+.admin-shell summary::-webkit-details-marker{display:none}
+.admin-shell summary:after{content:"＋";position:absolute;right:2px;top:0;color:#c4b5fd;transition:transform .2s}
+.admin-shell details[open] summary:after{content:"−";transform:rotate(180deg)}
+.admin-shell label[for],.admin-shell form label{color:#c4b5fd}
+.admin-shell label:has(input[type=file]){border-color:#a78bfa66!important;background:linear-gradient(110deg,#8b5cf615,#06b6d410);transition:.2s}
+.admin-shell label:has(input[type=file]):hover{border-color:#c4b5fd!important;background:#8b5cf626}
+.admin-shell .text-emerald-300{color:#6ee7b7}
+.admin-shell .text-amber-300{color:#fcd34d}
+.admin-shell a.underline{color:#a5f3fc}
+@keyframes adminFloat{from{transform:translate3d(0,-18px,0) scale(.92)}to{transform:translate3d(28px,30px,0) scale(1.1)}}
+@keyframes adminCardIn{from{opacity:0;transform:translateY(13px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.admin-shell:before,.admin-shell:after,.admin-shell .glass{animation:none!important}}
