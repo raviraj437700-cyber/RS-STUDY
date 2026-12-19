@@ -77,3 +77,18 @@
 @keyframes adminFloat{from{transform:translate3d(0,-18px,0) scale(.92)}to{transform:translate3d(28px,30px,0) scale(1.1)}}
 @keyframes adminCardIn{from{opacity:0;transform:translateY(13px)}to{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){.admin-shell:before,.admin-shell:after,.admin-shell .glass{animation:none!important}}
+
+.chapter-card{position:relative;min-height:72px;padding:12px 13px;background:linear-gradient(110deg,var(--chapter-bg),rgba(12,15,34,.78));border-color:var(--chapter-border);box-shadow:inset 3px 0 0 var(--chapter-accent),0 8px 22px #0002;transition:transform .22s,border-color .22s,box-shadow .22s}
+.chapter-card:hover{transform:translateY(-2px);border-color:var(--chapter-accent);box-shadow:inset 3px 0 0 var(--chapter-accent),0 10px 28px #0004}
+.chapter-tone-0{--chapter-accent:#c4b5fd;--chapter-bg:rgba(109,40,217,.22);--chapter-border:rgba(196,181,253,.45)}
+.chapter-tone-1{--chapter-accent:#67e8f9;--chapter-bg:rgba(8,145,178,.2);--chapter-border:rgba(103,232,249,.42)}
+.chapter-tone-2{--chapter-accent:#f9a8d4;--chapter-bg:rgba(190,24,93,.2);--chapter-border:rgba(249,168,212,.42)}
+.chapter-tone-3{--chapter-accent:#fcd34d;--chapter-bg:rgba(180,83,9,.2);--chapter-border:rgba(252,211,77,.42)}
+.chapter-tone-4{--chapter-accent:#86efac;--chapter-bg:rgba(22,163,74,.19);--chapter-border:rgba(134,239,172,.4)}
+.chapter-tone-5{--chapter-accent:#93c5fd;--chapter-bg:rgba(37,99,235,.2);--chapter-border:rgba(147,197,253,.42)}
+.chapter-number{background:linear-gradient(145deg,var(--chapter-accent),rgba(255,255,255,.2));color:#101426;box-shadow:0 4px 14px color-mix(in srgb,var(--chapter-accent) 25%,transparent)}
+.chapter-pending{display:flex;flex-shrink:0;align-items:center;justify-content:center;border:1px solid var(--chapter-border);border-radius:10px;background:var(--chapter-bg);padding:10px;color:var(--chapter-accent)}
+.chapter-card .download-button{border-color:var(--chapter-border);background:var(--chapter-bg);color:var(--chapter-accent)}
+.complete-pdf-card{border:1px solid #fbbf24b8;background:linear-gradient(110deg,rgba(180,83,9,.34),rgba(120,53,15,.2) 55%,rgba(217,119,6,.26));box-shadow:inset 4px 0 0 #fbbf24,0 12px 32px rgba(180,83,9,.2)}
+.complete-pdf-card .download-button{border-color:#fbbf24aa;background:linear-gradient(135deg,#f59e0b,#d97706);color:#241300;font-weight:900}
+.complete-pdf-card .download-button:hover{background:linear-gradient(135deg,#fcd34d,#f59e0b)}
