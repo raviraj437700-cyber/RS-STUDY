@@ -159,3 +159,45 @@ html,body{background:#fff5dc!important;color:var(--ink)}
 .study-panel .text-slate-400,.study-panel .text-slate-500,.study-panel .text-slate-600{color:#66695e!important}
 @media(max-width:640px){.rs-shell:before,.admin-shell:before{width:58vw;opacity:.62}.class-card{min-height:160px!important;margin-top:24px!important;padding:15px!important}.class-card:after{top:-31px;height:30px}.subject-card,.chapter-card{margin-top:19px!important;padding:11px!important}.subject-card:before,.chapter-card:before{top:-24px;height:22px}}
 @media(prefers-reduced-motion:reduce){.class-card,.subject-card,.chapter-card,.rs-shell:after,.admin-shell:after{animation:none!important}}
+
+/* Visibility + more realistic forest backdrop refinements */
+html,body{background:#e9dfc5!important;color:#17283b!important}
+.rs-shell,.admin-shell{background:linear-gradient(112deg,#e9dfc5 0%,#eee4ce 48%,#d9cfb6 100%)!important}
+.rs-shell:before,.admin-shell:before{
+ width:min(56vw,760px)!important;opacity:1!important;
+ background:
+ radial-gradient(ellipse at 70% 5%,#285c1d 0 5%,transparent 17%),
+ radial-gradient(ellipse at 49% 1%,#477d27 0 6%,transparent 20%),
+ radial-gradient(ellipse at 89% 15%,#2f6820 0 7%,transparent 19%),
+ radial-gradient(ellipse at 63% 23%,#6a9a35 0 5%,transparent 16%),
+ radial-gradient(ellipse at 95% 36%,#386d21 0 7%,transparent 19%),
+ radial-gradient(ellipse at 74% 83%,#355f22 0 8%,transparent 22%),
+ repeating-linear-gradient(102deg,transparent 0 16px,rgba(40,24,12,.28) 17px 19px,transparent 20px 31px),
+ linear-gradient(76deg,transparent 0 35%,#3a2617 36% 40%,#79502c 41% 45%,#a06c3b 46% 49%,#58371e 50% 54%,#302116 55% 59%,transparent 60%),
+ linear-gradient(120deg,transparent 0 17%,#51331d 18% 20%,#956438 21% 22%,transparent 23%),
+ radial-gradient(ellipse at 73% 100%,#365c22 0 12%,transparent 29%)!important;
+ filter:drop-shadow(-8px 4px 8px rgba(50,35,17,.24));
+}
+.rs-shell:after,.admin-shell:after{z-index:40!important}
+.study-panel{background:rgba(246,239,220,.78)!important}
+.study-panel h1,.study-panel h2,.study-panel h3,.study-panel b,.study-panel strong{color:#14283f!important}
+.study-panel p,.study-panel small{color:#414b4a!important}
+.study-panel .text-slate-400,.study-panel .text-slate-500,.study-panel .text-slate-600{color:#46514f!important}
+.study-panel input{color:#14283f!important;background:rgba(255,252,240,.9)!important}
+.study-panel input::placeholder{color:#555f5b!important;opacity:1}
+.study-panel .rounded-xl.border.border-dashed{color:#263b4b!important;background:rgba(255,250,234,.9)!important;border-color:#465a5b!important}
+.study-panel a.flex.items-center{color:#14283f!important;background:#fff9e9!important;border-color:#344b56!important}
+.study-panel .subject-card,.study-panel .chapter-card{color:#14283f!important}
+.subject-card b,.chapter-card span{color:#14283f!important}
+.class-tag,.class-icon,.subject-icon,.chapter-number{color:#14283f!important}
+.hanging-section-card{position:relative;margin-top:35px!important;overflow:visible!important;background:linear-gradient(145deg,#f8d46b,#eeb83c)!important;color:#17283b!important;border:2px solid #17283b!important;border-radius:19px!important;box-shadow:4px 5px 0 #17283b!important}
+.hanging-section-card:before{content:"";position:absolute;z-index:-1;left:22%;right:22%;height:38px;top:-39px;background:linear-gradient(62deg,transparent 0 47%,#8b6338 48% 51%,transparent 52%),linear-gradient(118deg,transparent 0 47%,#8b6338 48% 51%,transparent 52%)}
+.hanging-section-card h3,.hanging-section-card p{color:#17283b!important}
+.hanging-section-card a{background:#fff9e9!important;color:#17283b!important;border:1.5px solid #263c4b!important}
+.hanging-section-card:nth-child(4n+2){background:linear-gradient(145deg,#83dcca,#48bfa9)!important}
+.hanging-section-card:nth-child(4n+3){background:linear-gradient(145deg,#d3b5f5,#ad8bdf)!important}
+.hanging-section-card:nth-child(4n){background:linear-gradient(145deg,#ffa99b,#ed796e)!important}
+.admin-shell .glass{background:rgba(246,239,220,.92)!important}
+.admin-shell .glass h1,.admin-shell .glass h2,.admin-shell .glass h3,.admin-shell .glass p,.admin-shell .glass label{color:#17283b!important}
+.admin-shell .glass .text-slate-400,.admin-shell .glass .text-slate-500,.admin-shell .glass .text-slate-600{color:#46514f!important}
+@media(max-width:640px){.rs-shell:before,.admin-shell:before{width:66vw!important;opacity:.82!important}.study-panel{background:rgba(246,239,220,.86)!important}}
