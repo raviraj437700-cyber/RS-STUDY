@@ -1,7 +1,11 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#080a16;color:#f5f5ff;font-family:Arial,Helvetica,sans-serif}.glass{background:linear-gradient(135deg,rgba(255,255,255,.11),rgba(255,255,255,.035));border:1px solid rgba(255,255,255,.14);box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 14px 45px rgba(0,0,0,.25);backdrop-filter:blur(18px)}.glow{box-shadow:0 0 0 1px rgba(139,92,246,.2),0 0 28px rgba(124,58,237,.17)}.grid-bg{background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:42px 42px}
+*{box-sizing:border-box}
+html{scroll-behavior:auto;min-height:100%;overflow-y:auto;overscroll-behavior-y:contain}
+body{margin:0;min-height:100%;overflow-x:clip;background:#080a16;color:#f5f5ff;font-family:Arial,Helvetica,sans-serif;-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased}
+button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
+.glass{background:linear-gradient(135deg,rgba(255,255,255,.11),rgba(255,255,255,.035));border:1px solid rgba(255,255,255,.14);box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 14px 45px rgba(0,0,0,.25);backdrop-filter:blur(18px)}.glow{box-shadow:0 0 0 1px rgba(139,92,246,.2),0 0 28px rgba(124,58,237,.17)}.grid-bg{background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:42px 42px}
 /* RS STUDY vibrant single-screen experience */
 .rs-shell{background:radial-gradient(ellipse at 50% 0%,#21154b 0%,#101126 42%,#080a16 100%);isolation:isolate}
 .ambient{position:absolute;pointer-events:none;border-radius:9999px;filter:blur(75px);opacity:.42;z-index:-1;animation:ambientFloat 12s ease-in-out infinite alternate}
@@ -92,3 +96,23 @@
 .complete-pdf-card{border:1px solid #fbbf24b8;background:linear-gradient(110deg,rgba(180,83,9,.34),rgba(120,53,15,.2) 55%,rgba(217,119,6,.26));box-shadow:inset 4px 0 0 #fbbf24,0 12px 32px rgba(180,83,9,.2)}
 .complete-pdf-card .download-button{border-color:#fbbf24aa;background:linear-gradient(135deg,#f59e0b,#d97706);color:#241300;font-weight:900}
 .complete-pdf-card .download-button:hover{background:linear-gradient(135deg,#fcd34d,#f59e0b)}
+
+/* Reliable page scrolling and lighter mobile rendering */
+.rs-shell{min-height:100svh;overflow-x:clip;overflow-y:visible;touch-action:pan-y;overscroll-behavior-y:contain}
+.rs-shell>.ambient{position:fixed;will-change:auto;transform:translateZ(0)}
+.study-panel{backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.admin-shell{overflow-x:clip;overflow-y:visible;min-height:100svh;touch-action:pan-y;overscroll-behavior-y:contain}
+.glass,.admin-shell .glass{backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+@media(max-width:768px){
+ .rs-shell>.ambient{filter:blur(38px);opacity:.22;animation:none}
+ .study-panel{animation:none;backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px)}
+ .class-card,.subject-card,.chapter-card{animation:none;transition:background-color .15s,border-color .15s}
+ .class-card:hover,.subject-card:hover,.chapter-card:hover{transform:none}
+ .admin-shell:before,.admin-shell:after{position:absolute;filter:blur(42px);animation:none;opacity:.2}
+ .admin-shell .glass{animation:none;backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px)}
+ .admin-shell .glass:hover{transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto!important}
+ .ambient,.admin-shell:before,.admin-shell:after{animation:none!important}
+}
