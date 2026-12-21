@@ -331,3 +331,15 @@ header .sm\:flex{background:#edf1e5!important;border-color:#d5dfce!important;col
  .subject-card,.chapter-card{min-height:62px!important}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* Homepage layout from the supplied RS STUDY wireframe */
+.rs-shell .home-small-class{min-height:145px!important;margin-top:24px!important;padding:15px!important}
+.rs-shell .home-small-class .class-number{font-size:42px!important;margin-top:12px!important}
+.rs-shell .home-large-class{min-height:175px!important;margin-top:30px!important;padding:20px!important}
+.rs-shell .home-large-class .class-number{font-size:58px!important;margin-top:12px!important}
+.rs-shell .promotion-frame{overflow:hidden;border:1px solid #d8c8a7;border-radius:18px;background:#fffaf0;box-shadow:0 8px 22px rgba(48,54,35,.10)}
+.rs-bottom-nav{background:rgba(255,250,240,.96);border:1px solid #d9cfb9;border-bottom:0;border-radius:18px 18px 0 0;box-shadow:0 -8px 24px rgba(49,54,37,.12);backdrop-filter:blur(16px)}
+.rs-bottom-nav button{display:flex;min-width:92px;flex-direction:column;align-items:center;gap:4px;padding:7px 14px;color:#6f7d70;font-size:10px;font-weight:800;transition:color .2s,transform .2s}
+.rs-bottom-nav button.active{color:#245840}
+.rs-bottom-nav button:active{transform:scale(.96)}
+@media(max-width:640px){.rs-shell .home-small-class{min-height:128px!important;padding:12px!important}.rs-shell .home-small-class .class-number{font-size:36px!important}.rs-shell .home-large-class{min-height:148px!important;padding:15px!important}.rs-bottom-nav button{min-width:82px;padding:7px 8px}}
