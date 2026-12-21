@@ -343,3 +343,52 @@ header .sm\:flex{background:#edf1e5!important;border-color:#d5dfce!important;col
 .rs-bottom-nav button.active{color:#245840}
 .rs-bottom-nav button:active{transform:scale(.96)}
 @media(max-width:640px){.rs-shell .home-small-class{min-height:128px!important;padding:12px!important}.rs-shell .home-small-class .class-number{font-size:36px!important}.rs-shell .home-large-class{min-height:148px!important;padding:15px!important}.rs-bottom-nav button{min-width:82px;padding:7px 8px}}
+
+/* Final wireframe polish: one hanging rope per card + a few falling leaves */
+.rs-shell .class-card{
+  margin-top:30px!important;
+  transform-origin:50% -28px!important;
+  animation:rsCardSway 7.5s ease-in-out infinite!important;
+}
+.rs-shell .class-card:after{
+  content:""!important;position:absolute!important;z-index:-2!important;
+  left:50%!important;right:auto!important;top:-31px!important;
+  width:2px!important;height:31px!important;
+  background:linear-gradient(90deg,#927044,#c5a06a,#80613b)!important;
+  transform:none!important;box-shadow:1px 0 1px #fff7!important;
+}
+.rs-shell .home-small-class{min-height:145px!important;margin-top:30px!important}
+.rs-shell .home-large-class{min-height:175px!important;margin-top:30px!important}
+.rs-shell:after{
+  display:block!important;content:""!important;position:fixed!important;
+  inset:0!important;z-index:1!important;pointer-events:none!important;
+  opacity:.5!important;
+  background-image:
+    radial-gradient(ellipse 5px 9px at 8% 7%,#78934f 0 65%,transparent 70%),
+    radial-gradient(ellipse 4px 8px at 26% 24%,#a0a968 0 65%,transparent 70%),
+    radial-gradient(ellipse 5px 9px at 49% 11%,#6e8c48 0 65%,transparent 70%),
+    radial-gradient(ellipse 4px 8px at 73% 32%,#9ba45d 0 65%,transparent 70%),
+    radial-gradient(ellipse 5px 9px at 91% 16%,#718b48 0 65%,transparent 70%);
+  background-repeat:no-repeat;
+  animation:rsLeavesFall 22s linear infinite!important;
+}
+@keyframes rsCardSway{
+  0%,100%{transform:rotate(-.35deg)}
+  50%{transform:rotate(.35deg)}
+}
+@keyframes rsLeavesFall{
+  0%{transform:translate3d(0,-12vh,0) rotate(0);opacity:0}
+  12%{opacity:.5}
+  55%{transform:translate3d(-12px,52vh,0) rotate(95deg);opacity:.42}
+  88%{opacity:.35}
+  100%{transform:translate3d(18px,112vh,0) rotate(190deg);opacity:0}
+}
+.rs-bottom-nav{z-index:50!important}
+@media(max-width:640px){
+  .rs-shell .home-small-class{min-height:128px!important;margin-top:26px!important;padding:12px!important}
+  .rs-shell .home-large-class{min-height:148px!important;margin-top:27px!important;padding:15px!important}
+  .rs-shell .class-card:after{top:-27px!important;height:27px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .rs-shell:after,.rs-shell .class-card{animation:none!important}
+}
