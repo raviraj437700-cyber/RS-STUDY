@@ -156,3 +156,14 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .study-panel button.bg-gradient-to-br.from-violet-600\/30 p,.study-panel button.bg-gradient-to-br.from-amber-500\/20 p{color:#66746a!important}
 .study-panel button.bg-gradient-to-br.from-violet-600\/30 svg{color:#416f4b!important}
 .study-panel button.bg-gradient-to-br.from-amber-500\/20 svg{color:#a87524!important}
+
+/* Expandable chapter folders */
+.chapter-accordion{position:relative;border-radius:17px;background:#fffdf7;border:1px solid #e2d8c5;box-shadow:0 4px 0 #e7dfd0,0 8px 18px rgba(55,57,37,.045);overflow:visible}
+.chapter-accordion>.chapter-card{border:0!important;background:transparent!important;box-shadow:none!important;border-radius:16px!important}
+.chapter-accordion>.chapter-card:hover{transform:none!important;box-shadow:none!important}
+.chapter-material-count{font-size:10px;font-weight:700;color:#8b927e;background:#edf1e7;border:1px solid #dce5d5;border-radius:99px;padding:5px 8px;white-space:nowrap}
+.chapter-materials{padding:0 13px 14px 58px;display:grid;gap:10px;animation:panelIn .22s ease both}
+.chapter-materials .hanging-section-card{margin-top:0!important}
+.chapter-accordion:has(.chapter-materials){border-color:#a9bea1;box-shadow:0 4px 0 #d9e1d2,0 12px 24px rgba(55,57,37,.08)}
+.chapter-accordion:has(.chapter-materials)>.chapter-card{color:#214b3b!important}
+@media(max-width:480px){.chapter-materials{padding-left:13px}.chapter-material-count{font-size:9px}}
