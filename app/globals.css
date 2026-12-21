@@ -130,7 +130,6 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .admin-shell details{border-color:#e1d8c8!important;background:#fffdf7!important}
 .admin-shell summary{color:#345642!important}
 .admin-shell .text-red-300{color:#b85d4a!important}
-.admin-shell .text-white{color:var(--forest)!important}
 .admin-shell .bg-white\\/10{background:#edf1e8!important}
 .admin-shell .bg-black\\/20{background:#f3efe5!important}
 
@@ -146,3 +145,14 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
  .rs-shell:before,.admin-shell:before{opacity:.13;background-size:auto}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* Home feature tiles: coordinated, non-neon accents */
+.study-panel button.bg-gradient-to-br.from-violet-600\\/30{
+ background:linear-gradient(135deg,#e5eee1,#d4e2d2)!important;border:1px solid #b9cdb6!important;color:#244b38!important;box-shadow:0 4px 0 #b9cbb4,0 10px 22px #40563b12!important
+}
+.study-panel button.bg-gradient-to-br.from-amber-500\\/20{
+ background:linear-gradient(135deg,#f8ead0,#f1ddc1)!important;border:1px solid #e4c99f!important;color:#704c24!important;box-shadow:0 4px 0 #e3c99f,0 10px 22px #6e522512!important
+}
+.study-panel button.bg-gradient-to-br.from-violet-600\\/30 p,.study-panel button.bg-gradient-to-br.from-amber-500\\/20 p{color:#66746a!important}
+.study-panel button.bg-gradient-to-br.from-violet-600\\/30 svg{color:#416f4b!important}
+.study-panel button.bg-gradient-to-br.from-amber-500\\/20 svg{color:#a87524!important}
