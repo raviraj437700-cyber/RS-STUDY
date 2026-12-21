@@ -1,6 +1,6 @@
 "use client";
 import {useEffect,useMemo,useState} from "react";
-import {ArrowLeft,ArrowUpRight,BookOpen,GraduationCap,Search,FileText,Download,Sparkles,Menu,X,BookMarked,ChevronRight,Home,Atom,FlaskConical,Calculator,Palette,FolderOpen,Star,Layers3,Info} from "lucide-react";
+import {ArrowLeft,ArrowUpRight,BookOpen,GraduationCap,Search,FileText,Download,Sparkles,Menu,X,BookMarked,ChevronRight,Home,Atom,FlaskConical,Calculator,Palette,FolderOpen,Star,Layers3,Info,ChevronDown} from "lucide-react";
 import {catalog} from "@/lib/catalog";
 import {createClient} from "@supabase/supabase-js";
 const url=process.env.NEXT_PUBLIC_SUPABASE_URL,key=process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
