@@ -331,3 +331,12 @@ header .sm\:flex{background:#edf1e5!important;border-color:#d5dfce!important;col
  .subject-card,.chapter-card{min-height:62px!important}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* Homepage wireframe proportions and promotion carousel */
+.rs-shell .home-mini-class{min-height:132px!important;padding:14px!important;border-radius:18px!important}
+.rs-shell .home-mini-class .class-number{font-size:38px!important;margin-top:10px!important}
+.rs-shell .home-mini-class .class-bottom{margin-top:auto;padding-top:8px}
+.rs-shell .home-feature-class{min-height:158px!important;border-radius:20px!important}
+.rs-shell .home-feature-class .class-number{font-size:52px!important;margin-top:12px!important}
+.rs-shell nav button{transition:color .2s,transform .2s}
+.rs-shell nav button:active{transform:scale(.96)}
