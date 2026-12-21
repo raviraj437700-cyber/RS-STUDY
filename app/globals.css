@@ -47,7 +47,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .brand-mark{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border:1px solid #75917a!important;border-radius:13px;background:linear-gradient(145deg,#214b3b,#47785b)!important;color:#fff!important;box-shadow:0 5px 0 #173a2e!important}
 .rs-shell header .text-lg{color:var(--forest)!important}
 .rs-shell header small{color:#849087!important}
-.rs-shell header .sm\\:flex{background:#edf1e5!important;border-color:#d5dfce!important;color:#526a58!important}
+.rs-shell header .sm\:flex{background:#edf1e5!important;border-color:#d5dfce!important;color:#526a58!important}
 .menu-button,.back-button{display:inline-flex;align-items:center;gap:8px;border:1px solid #d8cdb7!important;border-radius:12px;background:#fffaf0!important;padding:10px;color:var(--forest)!important;box-shadow:0 3px 0 #d8cfbd}
 .menu-button:hover,.back-button:hover{background:#e8efe4!important;border-color:#8da88a!important;transform:translateY(-2px)}
 .rs-shell .absolute.right-0.top-12{background:#fffaf0!important;border-color:var(--line)!important;box-shadow:0 16px 38px #3b39251c}
@@ -61,19 +61,19 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .study-panel .text-slate-300,.study-panel .text-slate-400{color:#68776e!important}
 .study-panel .text-slate-500,.study-panel .text-slate-600{color:#89948a!important}
 .study-panel .border-b,.study-panel .border-t{border-color:#e7decd!important}
-.study-panel .border-white\\/10{border-color:#e1d8c7!important}
-.study-panel .bg-black\\/20{background:#f3efe5!important}
-.study-panel .bg-white\\/\\[\\.045\\],.study-panel .bg-white\\/5{background:#f4f0e6!important}
+.study-panel .border-white\/10{border-color:#e1d8c7!important}
+.study-panel .bg-black\/20{background:#f3efe5!important}
+.study-panel .bg-white\/\[\.045\],.study-panel .bg-white\/5{background:#f4f0e6!important}
 .study-panel .crumb{border:1px solid #e3dac8;background:#eee9dc!important;color:#64756b!important}
 .study-panel .crumb-active{background:#e2ebdf!important;color:#285540!important;border-color:#cbd9c5}
 .study-panel .text-violet-200,.study-panel .text-violet-300{color:#3f6c50!important}
 .study-panel .text-amber-200,.study-panel .text-amber-300{color:#9a6b1c!important}
-.study-panel .bg-violet-400\\/10,.study-panel .bg-violet-500\\/10{background:#e8efe3!important}
-.study-panel .border-violet-300\\/25,.study-panel .border-violet-300\\/20{border-color:#cbd9c5!important}
+.study-panel .bg-violet-400\/10,.study-panel .bg-violet-500\/10{background:#e8efe3!important}
+.study-panel .border-violet-300\/25,.study-panel .border-violet-300\/20{border-color:#cbd9c5!important}
 .study-panel input{color:#31483b!important}
 .study-panel input::placeholder{color:#9aa397!important}
 .study-panel input:focus{outline:2px solid #a8bda0!important;outline-offset:1px}
-.study-panel .rounded-full.border.border-violet-300\\/25{background:#e8efe3!important;border-color:#cbd9c5!important;color:#38644d!important}
+.study-panel .rounded-full.border.border-violet-300\/25{background:#e8efe3!important;border-color:#cbd9c5!important;color:#38644d!important}
 
 /* Class tiles: rope-hung illustrated boards */
 .class-card{position:relative;isolation:isolate;display:flex;min-height:205px!important;flex-direction:column;overflow:visible!important;margin-top:27px!important;padding:20px!important;text-align:left;border:2px solid #284637!important;border-radius:18px!important;box-shadow:5px 7px 0 #294638!important;transform-origin:50% -25px;animation:gentleSwing 7s ease-in-out infinite!important;color:white!important}
@@ -106,10 +106,10 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .chapter-tone-0{border-left:4px solid #4f8060!important}.chapter-tone-1{border-left:4px solid #d39b45!important}.chapter-tone-2{border-left:4px solid #6c8db0!important}.chapter-tone-3{border-left:4px solid #c97960!important}.chapter-tone-4{border-left:4px solid #8a78a8!important}.chapter-tone-5{border-left:4px solid #8c9c58!important}
 .hanging-section-card{position:relative!important;margin-top:8px!important;padding:17px!important}
 .hanging-section-card:before{content:"";position:absolute;left:28px;top:-13px;height:13px;border-left:1px dashed var(--rope);opacity:.8}
-.hanging-section-card .bg-black\\/20{background:#f2eee4!important}
+.hanging-section-card .bg-black\/20{background:#f2eee4!important}
 .hanging-section-card a{background:#f5f1e8!important;border-color:#e2d8c7!important;color:#385b49!important}
-.study-panel .rounded-2xl.border.border-violet-300\\/20{background:#e8efe3!important;border-color:#cbd9c5!important}
-.study-panel .rounded-2xl.border.border-violet-300\\/20 p{color:#477354!important}
+.study-panel .rounded-2xl.border.border-violet-300\/20{background:#e8efe3!important;border-color:#cbd9c5!important}
+.study-panel .rounded-2xl.border.border-violet-300\/20 p{color:#477354!important}
 
 /* Admin area uses the same paper, wood and leaf palette */
 .admin-shell{color:var(--ink)!important}
@@ -125,13 +125,13 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .admin-shell .text-cyan-300{color:#4d8291!important}
 .admin-shell .text-emerald-300{color:#58865b!important}
 .admin-shell .text-amber-300,.admin-shell .text-amber-200{color:#a87524!important}
-.admin-shell .border-white\\/10{border-color:#e2d8c5!important}
-.admin-shell .bg-white\\/\\[\\.025\\],.admin-shell .bg-black\\/20,.admin-shell .bg-white\\/5{background:#f5f0e5!important}
+.admin-shell .border-white\/10{border-color:#e2d8c5!important}
+.admin-shell .bg-white\/\[\.025\],.admin-shell .bg-black\/20,.admin-shell .bg-white\/5{background:#f5f0e5!important}
 .admin-shell details{border-color:#e1d8c8!important;background:#fffdf7!important}
 .admin-shell summary{color:#345642!important}
 .admin-shell .text-red-300{color:#b85d4a!important}
-.admin-shell .bg-white\\/10{background:#edf1e8!important}
-.admin-shell .bg-black\\/20{background:#f3efe5!important}
+.admin-shell .bg-white\/10{background:#edf1e8!important}
+.admin-shell .bg-black\/20{background:#f3efe5!important}
 
 @keyframes panelIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
 @keyframes gentleSwing{0%,100%{rotate:-.6deg}50%{rotate:.6deg}}
@@ -147,12 +147,12 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 
 /* Home feature tiles: coordinated, non-neon accents */
-.study-panel button.bg-gradient-to-br.from-violet-600\\/30{
+.study-panel button.bg-gradient-to-br.from-violet-600\/30{
  background:linear-gradient(135deg,#e5eee1,#d4e2d2)!important;border:1px solid #b9cdb6!important;color:#244b38!important;box-shadow:0 4px 0 #b9cbb4,0 10px 22px #40563b12!important
 }
-.study-panel button.bg-gradient-to-br.from-amber-500\\/20{
+.study-panel button.bg-gradient-to-br.from-amber-500\/20{
  background:linear-gradient(135deg,#f8ead0,#f1ddc1)!important;border:1px solid #e4c99f!important;color:#704c24!important;box-shadow:0 4px 0 #e3c99f,0 10px 22px #6e522512!important
 }
-.study-panel button.bg-gradient-to-br.from-violet-600\\/30 p,.study-panel button.bg-gradient-to-br.from-amber-500\\/20 p{color:#66746a!important}
-.study-panel button.bg-gradient-to-br.from-violet-600\\/30 svg{color:#416f4b!important}
-.study-panel button.bg-gradient-to-br.from-amber-500\\/20 svg{color:#a87524!important}
+.study-panel button.bg-gradient-to-br.from-violet-600\/30 p,.study-panel button.bg-gradient-to-br.from-amber-500\/20 p{color:#66746a!important}
+.study-panel button.bg-gradient-to-br.from-violet-600\/30 svg{color:#416f4b!important}
+.study-panel button.bg-gradient-to-br.from-amber-500\/20 svg{color:#a87524!important}
