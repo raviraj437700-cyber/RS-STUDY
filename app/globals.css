@@ -392,3 +392,36 @@ header .sm\:flex{background:#edf1e5!important;border-color:#d5dfce!important;col
 @media(prefers-reduced-motion:reduce){
   .rs-shell:after,.rs-shell .class-card{animation:none!important}
 }
+
+/* Chapter accordion + legible typography refinement */
+html,body,.rs-shell,.admin-shell{
+ font-family:Inter,"Segoe UI",Roboto,Arial,sans-serif!important;
+ font-optical-sizing:auto;
+}
+.rs-shell{font-size:15px;line-height:1.55;letter-spacing:.005em}
+.study-panel h1{font-size:clamp(1.55rem,4vw,2rem)!important;line-height:1.2!important;letter-spacing:-.035em!important;font-weight:850!important}
+.study-panel h2{font-size:clamp(1.12rem,3vw,1.35rem)!important;line-height:1.3!important;letter-spacing:-.02em!important;font-weight:800!important}
+.study-panel h3{line-height:1.4!important;letter-spacing:-.01em}
+.study-panel p{line-height:1.65!important}
+.study-panel .text-xs{font-size:12px!important;line-height:1.55!important}
+.study-panel .text-\[10px\]{font-size:11px!important;line-height:1.45!important}
+.study-panel .text-\[9px\]{font-size:10px!important}
+.study-panel .text-slate-400,.study-panel .text-slate-500,.study-panel .text-slate-600{color:#596a60!important}
+.study-panel .text-white{color:#203e32!important}
+.study-panel .chapter-accordion{min-width:0}
+.study-panel .chapter-card{display:flex;min-height:68px!important;align-items:center;gap:12px;padding:13px 15px!important;text-align:left}
+.study-panel .chapter-card span:not(.chapter-number){color:#213d32!important;font-size:13px!important;font-weight:700!important;line-height:1.5!important}
+.study-panel .chapter-expand-label{border:1px solid #c8d5c4;border-radius:999px;padding:3px 8px;color:#42694f!important;font-size:9px!important;font-weight:800!important;letter-spacing:.08em}
+.study-panel .chapter-chevron{flex-shrink:0;color:#42694f!important;transition:transform .22s ease}
+.study-panel .chapter-chevron.rotated{transform:rotate(180deg)}
+.study-panel .chapter-accordion.is-expanded>.chapter-card{border-radius:15px 15px 0 0!important;border-color:#8eae91!important;box-shadow:0 3px 0 #d8e2d4!important}
+.study-panel .chapter-expanded-content{display:grid;gap:9px;padding:13px;background:#edf2e8;border:1px solid #cbd9c7;border-top:0;border-radius:0 0 15px 15px;box-shadow:0 5px 12px rgba(48,70,48,.06)}
+.study-panel .chapter-expanded-content .hanging-section-card{margin:0!important;box-shadow:none!important}
+.study-panel .chapter-empty{padding:12px 14px;border:1px dashed #b7c9b3;border-radius:11px;color:#637369;font-size:12px;line-height:1.6}
+.study-panel .chapter-legacy-link{display:flex;align-items:center;gap:10px;padding:12px;border:1px solid #d6e0d1;border-radius:11px;background:#fffdf7;color:#315b43;font-size:13px;font-weight:650}
+.study-panel .chapter-legacy-link span{flex:1;min-width:0}
+@media(max-width:640px){
+ .rs-shell{font-size:14px}
+ .study-panel .chapter-card{min-height:64px!important;padding:11px!important}
+ .study-panel .chapter-card span:not(.chapter-number){font-size:12px!important}
+}
